@@ -1,0 +1,610 @@
+/* ============================================
+   PARKIR KELUAR - PREMIUM ELEGANT THEME
+   Warna: Abu Tua (#1a1a2e, #2a2a2a, #1f1f1f) + Emas (#D4AF37, #FFD700)
+   ============================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', 'Montserrat', 'Poppins', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #0f0f1a 0%, #1a1a2e 50%, #16213e 100%);
+    min-height: 100vh;
+    color: #E8E8E8;
+}
+
+/* ========== NAVBAR PREMIUM ========== */
+.navbar {
+    background: #1f1f2a;
+    background: linear-gradient(90deg, #1a1a2a 0%, #242435 100%);
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+    border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav-left {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.back-btn {
+    background: rgba(212, 175, 55, 0.15);
+    padding: 8px 18px;
+    border-radius: 30px;
+    text-decoration: none;
+    color: #D4AF37;
+    font-size: 18px;
+    transition: all 0.3s ease;
+    border: 1px solid rgba(212, 175, 55, 0.3);
+}
+
+.back-btn:hover {
+    background: rgba(212, 175, 55, 0.3);
+    transform: translateX(-3px);
+}
+
+.nav-title {
+    font-size: 18px;
+    font-weight: 500;
+    background: linear-gradient(135deg, #F5E6A3 0%, #D4AF37 50%, #FFD700 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.user-name {
+    color: #D4AF37;
+    font-weight: 500;
+    padding: 5px 12px;
+    background: rgba(212, 175, 55, 0.1);
+    border-radius: 20px;
+    border: 1px solid rgba(212, 175, 55, 0.3);
+}
+
+.logout-btn {
+    background: rgba(220, 53, 69, 0.2);
+    color: #ff6b6b;
+    padding: 8px 18px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-size: 14px;
+    transition: all 0.3s ease;
+    border: 1px solid rgba(220, 53, 69, 0.3);
+}
+
+.logout-btn:hover {
+    background: rgba(220, 53, 69, 0.4);
+}
+
+/* ========== CONTAINER UTAMA ========== */
+.container {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 30px;
+}
+
+/* ========== CARD UTAMA ========== */
+.card {
+    background: linear-gradient(145deg, #242435 0%, #1a1a2a 100%);
+    border-radius: 28px;
+    padding: 35px;
+    border: 1px solid rgba(212, 175, 55, 0.2);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s ease;
+    margin-bottom: 25px;
+    animation: fadeInUp 0.5s ease-out;
+}
+
+.card:hover {
+    border-color: rgba(212, 175, 55, 0.4);
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.4);
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ========== CARD HEADER ========== */
+.card-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.card-header .icon {
+    font-size: 60px;
+    background: linear-gradient(135deg, #D4AF37, #B8860B);
+    width: 100px;
+    height: 100px;
+    line-height: 100px;
+    border-radius: 50%;
+    margin: 0 auto 20px;
+    color: #1a1a2e;
+    box-shadow: 0 10px 30px rgba(212, 175, 55, 0.3);
+}
+
+.card-header h2 {
+    background: linear-gradient(135deg, #F5E6A3 0%, #D4AF37 50%, #FFD700 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.card-header p {
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 14px;
+}
+
+/* ========== DETAIL CARD ========== */
+.detail-card {
+    background: rgba(212, 175, 55, 0.05);
+    border-radius: 20px;
+    padding: 20px;
+    margin-bottom: 20px;
+    border: 1px solid rgba(212, 175, 55, 0.15);
+}
+
+.detail-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 0;
+    border-bottom: 1px dashed rgba(212, 175, 55, 0.15);
+}
+
+.detail-row:last-child {
+    border-bottom: none;
+}
+
+.detail-label {
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.detail-value {
+    color: #D4AF37;
+    font-weight: 500;
+    font-size: 14px;
+    text-align: right;
+}
+
+/* ========== TOTAL HARGA ========== */
+.total-harga {
+    background: linear-gradient(135deg, #D4AF37, #B8860B);
+    border-radius: 20px;
+    padding: 20px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.total-harga .label {
+    font-size: 14px;
+    color: #1a1a2e;
+    font-weight: 500;
+    letter-spacing: 2px;
+    margin-bottom: 5px;
+}
+
+.total-harga .value {
+    font-size: 32px;
+    font-weight: 700;
+    color: #1a1a2e;
+}
+
+/* ========== QRIS STATUS ========== */
+.qris-status {
+    background: rgba(111, 66, 193, 0.15);
+    border: 1px solid rgba(111, 66, 193, 0.3);
+    border-radius: 20px;
+    padding: 20px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.qris-status .timer-status {
+    font-size: 24px;
+    font-weight: bold;
+    color: #D4AF37;
+    margin: 10px 0;
+}
+
+/* ========== BUTTONS ========== */
+.btn-group {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.btn {
+    flex: 1;
+    padding: 14px 20px;
+    border-radius: 40px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    text-align: center;
+    border: none;
+    font-family: inherit;
+}
+
+.btn-cash {
+    background: linear-gradient(135deg, #28a745, #1e7e34);
+    color: white;
+    box-shadow: 0 4px 12px rgba(40, 167, 69, 0.3);
+}
+
+.btn-cash:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(40, 167, 69, 0.4);
+}
+
+.btn-qris {
+    background: linear-gradient(135deg, #6f42c1, #5a32a3);
+    color: white;
+    box-shadow: 0 4px 12px rgba(111, 66, 193, 0.3);
+}
+
+.btn-qris:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(111, 66, 193, 0.4);
+}
+
+.btn-selesai {
+    background: linear-gradient(135deg, #D4AF37, #B8860B);
+    color: #1a1a2e;
+    font-weight: 700;
+    width: 100%;
+    padding: 16px;
+    font-size: 16px;
+}
+
+.btn-selesai:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(212, 175, 55, 0.4);
+}
+
+.btn-selesai:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.btn-kembali {
+    background: rgba(108, 117, 125, 0.3);
+    color: #ccc;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    text-decoration: none;
+}
+
+.btn-kembali:hover {
+    background: rgba(108, 117, 125, 0.5);
+    transform: translateY(-2px);
+}
+
+.btn-search {
+    background: linear-gradient(135deg, #D4AF37, #B8860B);
+    color: #1a1a2e;
+    font-weight: 700;
+    width: 100%;
+    padding: 14px;
+    margin-top: 10px;
+}
+
+.btn-search:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(212, 175, 55, 0.4);
+}
+
+/* ========== FORM ========== */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: rgba(255, 255, 255, 0.7);
+    font-weight: 500;
+    font-size: 13px;
+}
+
+.form-control {
+    width: 100%;
+    padding: 14px 16px;
+    background: #2a2a3a;
+    border: 1px solid rgba(212, 175, 55, 0.3);
+    border-radius: 14px;
+    font-size: 15px;
+    transition: all 0.3s ease;
+    color: #E8E8E8;
+    font-family: inherit;
+}
+
+.form-control:focus {
+    outline: none;
+    border-color: #D4AF37;
+    box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.2);
+}
+
+.form-control::placeholder {
+    color: rgba(255, 255, 255, 0.3);
+}
+
+/* ========== SEARCH BOX ========== */
+.search-box {
+    text-align: center;
+}
+
+/* ========== KALKULATOR CASH ========== */
+.kalkulator-box {
+    background: rgba(212, 175, 55, 0.05);
+    border-radius: 20px;
+    padding: 25px;
+    margin: 20px 0;
+}
+
+.uang-row {
+    margin-bottom: 20px;
+}
+
+.uang-label {
+    display: block;
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 14px;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+.uang-input {
+    width: 100%;
+    padding: 16px;
+    background: #2a2a3a;
+    border: 1px solid rgba(212, 175, 55, 0.3);
+    border-radius: 14px;
+    font-size: 24px;
+    text-align: right;
+    font-weight: bold;
+    color: #D4AF37;
+    font-family: monospace;
+}
+
+.uang-input:focus {
+    outline: none;
+    border-color: #D4AF37;
+}
+
+.uang-result {
+    padding: 16px;
+    background: #2a2a3a;
+    border-radius: 14px;
+    font-size: 24px;
+    text-align: right;
+    font-weight: bold;
+    font-family: monospace;
+}
+
+.uang-result.kurang {
+    color: #ff8a8a;
+    background: rgba(220, 53, 69, 0.1);
+}
+
+.uang-result.cukup {
+    color: #8bc34a;
+    background: rgba(40, 167, 69, 0.1);
+}
+
+.uang-result.lebih {
+    color: #D4AF37;
+    background: rgba(212, 175, 55, 0.1);
+}
+
+.nominal-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.nominal-btn {
+    flex: 1;
+    min-width: 80px;
+    padding: 10px;
+    background: rgba(212, 175, 55, 0.15);
+    border: 1px solid rgba(212, 175, 55, 0.3);
+    border-radius: 30px;
+    color: #D4AF37;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.nominal-btn:hover {
+    background: rgba(212, 175, 55, 0.3);
+    transform: scale(1.02);
+}
+
+/* ========== ERROR MESSAGE ========== */
+.error-message {
+    background: rgba(220, 53, 69, 0.12);
+    color: #ff8a8a;
+    padding: 14px 18px;
+    border-radius: 14px;
+    margin-bottom: 25px;
+    font-size: 14px;
+    text-align: center;
+    border: 1px solid rgba(220, 53, 69, 0.3);
+}
+
+/* ========== SUCCESS PAGE ========== */
+.success-page {
+    text-align: center;
+    padding: 20px 0;
+}
+
+.success-icon {
+    font-size: 80px;
+    margin-bottom: 20px;
+}
+
+.transaction-id {
+    background: rgba(212, 175, 55, 0.15);
+    padding: 15px;
+    border-radius: 15px;
+    font-size: 20px;
+    font-weight: bold;
+    font-family: monospace;
+    color: #D4AF37;
+    margin: 20px 0;
+}
+
+.detail-transaksi {
+    background: rgba(212, 175, 55, 0.05);
+    border-radius: 15px;
+    padding: 20px;
+    text-align: left;
+}
+
+.detail-transaksi .row {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px dashed rgba(212, 175, 55, 0.15);
+}
+
+.detail-transaksi .row:last-child {
+    border-bottom: none;
+}
+
+/* ========== INFO PANDUAN ========== */
+.info-card {
+    background: rgba(212, 175, 55, 0.05);
+    border-radius: 20px;
+    padding: 20px;
+    border: 1px solid rgba(212, 175, 55, 0.15);
+}
+
+.info-card h4 {
+    color: #D4AF37;
+    margin-bottom: 15px;
+}
+
+.info-card ol {
+    margin-left: 20px;
+    color: rgba(255, 255, 255, 0.7);
+    line-height: 1.8;
+}
+
+.info-card strong {
+    color: #D4AF37;
+}
+
+/* ========== RESPONSIVE ========== */
+@media (max-width: 600px) {
+    .container {
+        padding: 20px;
+    }
+    
+    .card {
+        padding: 25px 20px;
+    }
+    
+    .navbar {
+        flex-direction: column;
+        gap: 12px;
+        padding: 12px 20px;
+    }
+    
+    .nav-left {
+        width: 100%;
+        justify-content: space-between;
+    }
+    
+    .user-info {
+        width: 100%;
+        justify-content: space-between;
+    }
+    
+    .card-header .icon {
+        width: 80px;
+        height: 80px;
+        line-height: 80px;
+        font-size: 48px;
+    }
+    
+    .card-header h2 {
+        font-size: 24px;
+    }
+    
+    .btn-group {
+        flex-direction: column;
+    }
+    
+    .total-harga .value {
+        font-size: 28px;
+    }
+    
+    .nominal-buttons {
+        gap: 8px;
+    }
+    
+    .nominal-btn {
+        font-size: 12px;
+        padding: 8px;
+    }
+}
+
+@media (max-width: 400px) {
+    .card {
+        padding: 20px 15px;
+    }
+    
+    .uang-input, .uang-result {
+        font-size: 20px;
+        padding: 12px;
+    }
+}
+
+/* ========== SCROLLBAR PREMIUM ========== */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #1a1a2a;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #D4AF37;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #FFD700;
+}

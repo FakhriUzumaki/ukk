@@ -1,0 +1,411 @@
+/* ============================================
+   CETAK STRUK - PREMIUM ELEGANT THEME
+   Warna: Abu Tua (#1a1a2e, #2a2a2a, #1f1f1f) + Emas (#D4AF37, #FFD700)
+   ============================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Courier New', 'Segoe UI', 'Montserrat', monospace;
+    background: linear-gradient(135deg, #0f0f1a 0%, #1a1a2e 50%, #16213e 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    position: relative;
+}
+
+/* Efek elegan */
+body::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: radial-gradient(circle at 20% 50%, rgba(212, 175, 55, 0.08) 0%, transparent 50%);
+    pointer-events: none;
+}
+
+.struk-container {
+    max-width: 450px;
+    width: 100%;
+    animation: fadeInUp 0.5s ease-out;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ========== STRUK CARD ========== */
+.struk {
+    background: linear-gradient(145deg, #1f1f2a 0%, #181822 100%);
+    padding: 35px 30px;
+    border-radius: 28px;
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.4);
+    border: 1px solid rgba(212, 175, 55, 0.3);
+    transition: all 0.3s ease;
+}
+
+.struk:hover {
+    border-color: rgba(212, 175, 55, 0.5);
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.5);
+}
+
+/* ========== HEADER STRUK ========== */
+.header {
+    text-align: center;
+    margin-bottom: 25px;
+    border-bottom: 2px dashed rgba(212, 175, 55, 0.4);
+    padding-bottom: 15px;
+}
+
+.header h1 {
+    font-size: 26px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    background: linear-gradient(135deg, #F5E6A3 0%, #D4AF37 50%, #FFD700 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    margin-bottom: 8px;
+    font-family: 'Courier New', monospace;
+}
+
+.header p {
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 12px;
+    letter-spacing: 0.5px;
+}
+
+/* ========== ID PARKIR ========== */
+.id-parkir {
+    text-align: center;
+    margin: 25px 0;
+    padding: 20px;
+    background: linear-gradient(135deg, #D4AF37, #B8860B);
+    border-radius: 20px;
+    color: #1a1a2e;
+    box-shadow: 0 10px 25px rgba(212, 175, 55, 0.3);
+}
+
+.id-parkir .label {
+    font-size: 12px;
+    opacity: 0.9;
+    margin-bottom: 8px;
+    letter-spacing: 1px;
+    font-weight: 600;
+}
+
+.id-parkir .value {
+    font-size: 42px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    word-break: break-all;
+    font-family: 'Courier New', monospace;
+}
+
+/* ========== INFO SECTION ========== */
+.info-section {
+    margin: 25px 0;
+    background: rgba(212, 175, 55, 0.03);
+    border-radius: 16px;
+    padding: 5px 0;
+}
+
+.info-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 15px;
+    border-bottom: 1px dotted rgba(212, 175, 55, 0.2);
+}
+
+.info-row:last-child {
+    border-bottom: none;
+}
+
+.info-label {
+    font-weight: bold;
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 13px;
+}
+
+.info-value {
+    color: #D4AF37;
+    text-align: right;
+    max-width: 60%;
+    font-weight: 500;
+    font-size: 13px;
+}
+
+/* ========== CIRI-CIRI ========== */
+.ciri-ciri {
+    background: rgba(212, 175, 55, 0.05);
+    padding: 18px;
+    border-radius: 16px;
+    margin: 25px 0;
+    border-left: 4px solid #D4AF37;
+}
+
+.ciri-ciri .label {
+    font-weight: bold;
+    color: #D4AF37;
+    margin-bottom: 10px;
+    display: block;
+    font-size: 13px;
+}
+
+.ciri-ciri .text {
+    color: rgba(255, 255, 255, 0.7);
+    font-style: italic;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+/* ========== FOOTER ========== */
+.footer {
+    text-align: center;
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 2px dashed rgba(212, 175, 55, 0.3);
+}
+
+.footer p {
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 11px;
+    margin-bottom: 6px;
+}
+
+.footer .thanks {
+    font-size: 20px;
+    font-weight: bold;
+    background: linear-gradient(135deg, #F5E6A3 0%, #D4AF37 50%, #FFD700 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    margin-top: 12px;
+    letter-spacing: 2px;
+}
+
+/* ========== ACTION BUTTONS ========== */
+.action-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.btn {
+    flex: 1;
+    padding: 14px 20px;
+    border: none;
+    border-radius: 40px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    text-align: center;
+    font-family: 'Segoe UI', sans-serif;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.btn-print {
+    background: linear-gradient(135deg, #D4AF37, #B8860B);
+    color: #1a1a2e;
+    box-shadow: 0 4px 12px rgba(212, 175, 55, 0.3);
+}
+
+.btn-print:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(212, 175, 55, 0.4);
+}
+
+.btn-back {
+    background: rgba(108, 117, 125, 0.3);
+    color: #ccc;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.btn-back:hover {
+    background: rgba(108, 117, 125, 0.5);
+    transform: translateY(-3px);
+}
+
+/* Link kembali ke dashboard */
+.back-dashboard {
+    text-align: center;
+    margin-top: 18px;
+}
+
+.back-dashboard a {
+    color: rgba(255, 255, 255, 0.5);
+    text-decoration: none;
+    font-size: 13px;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.back-dashboard a:hover {
+    color: #D4AF37;
+    transform: translateX(-3px);
+}
+
+/* ========== RESPONSIVE ========== */
+@media (max-width: 500px) {
+    .struk {
+        padding: 25px 20px;
+    }
+    
+    .id-parkir .value {
+        font-size: 32px;
+    }
+    
+    .action-buttons {
+        flex-direction: column;
+        gap: 12px;
+    }
+    
+    .btn {
+        padding: 12px;
+    }
+    
+    .info-row {
+        flex-direction: column;
+        gap: 5px;
+    }
+    
+    .info-value {
+        text-align: left;
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 380px) {
+    .struk {
+        padding: 20px 15px;
+    }
+    
+    .header h1 {
+        font-size: 22px;
+    }
+    
+    .id-parkir .value {
+        font-size: 26px;
+        letter-spacing: 2px;
+    }
+}
+
+/* ========== PRINT STYLE ========== */
+@media print {
+    body {
+        background: white;
+        padding: 0;
+        margin: 0;
+    }
+    
+    body::before {
+        display: none;
+    }
+    
+    .struk-container {
+        max-width: 100%;
+        margin: 0;
+        padding: 0;
+    }
+    
+    .struk {
+        background: white;
+        border: 1px solid #ddd;
+        border-radius: 0;
+        padding: 15px;
+        box-shadow: none;
+    }
+    
+    .struk:hover {
+        border-color: #ddd;
+        box-shadow: none;
+    }
+    
+    .header h1 {
+        color: #1a1a2e;
+        background: none;
+        -webkit-background-clip: unset;
+        background-clip: unset;
+    }
+    
+    .id-parkir {
+        background: #2a5298;
+        color: white;
+    }
+    
+    .info-label {
+        color: #555;
+    }
+    
+    .info-value {
+        color: #333;
+    }
+    
+    .ciri-ciri {
+        border-left-color: #2a5298;
+    }
+    
+    .ciri-ciri .label {
+        color: #2a5298;
+    }
+    
+    .ciri-ciri .text {
+        color: #666;
+    }
+    
+    .footer .thanks {
+        color: #1e3c72;
+        background: none;
+        -webkit-background-clip: unset;
+        background-clip: unset;
+    }
+    
+    .action-buttons,
+    .back-dashboard,
+    .no-print {
+        display: none !important;
+    }
+}
+
+/* ========== SCROLLBAR PREMIUM ========== */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #1a1a2a;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #D4AF37;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #FFD700;
+}
